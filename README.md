@@ -46,8 +46,8 @@
 
 ## 📫 Find me · Liên hệ
 
-- GitHub: [@your-username](https://github.com/your-username)
-- Email: your-email@example.com
+- GitHub: [@your-username](https://github.com/LyraEverlyn)
+- Email: lyraeverlyn@protonmail.com
 
 ---
 
