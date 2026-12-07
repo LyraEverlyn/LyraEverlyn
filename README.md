@@ -35,39 +35,6 @@
 - GitHub: [@LyraEverlyn](https://github.com/LyraEverlyn)
 - Email: [lyraeverlyn@protonmail.com](mailto:lyraeverlyn@protonmail.com)
 
-<br>
-
----
-
-<div align="center">
-
-## 🇻🇳 Tiếng Việt
-
-*Khúc nhạc của những vì sao không bao giờ tắt.*
-
-</div>
-
-## 🌠 Ý nghĩa cái tên
-
-**Lyra Everlyn** là sự gặp nhau của một vì sao và sự vĩnh cửu.
-
-*Lyra*, chòm Thiên Cầm, là cây đàn của Orpheus treo giữa bầu trời, nơi có sao Chức Nữ Vega tỏa sáng: âm nhạc, ánh sáng và những câu chuyện được kể mãi qua nhiều thế hệ.
-
-*Everlyn* mang trong mình chữ **"ever"**, mãi mãi. Ghép lại, cái tên giống như một khúc nhạc của các vì sao không bao giờ tắt: một ánh sáng lặng lẽ nhưng bền bỉ, một giai điệu vẫn ngân dù thời gian trôi qua. Tên mở đầu bằng **"Ly"** và khép lại bằng **"lyn"**, như một vòng tròn trọn vẹn, như sao trời cứ xoay vòng rồi lại trở về đúng chỗ của mình.
-
-> 💡 Là **Everlyn**, có chữ **r**, không phải Evelyn. Chính chữ "r" ấy làm nên sự khác biệt.
-
-## 👋 Về mình
-
-- 🇻🇳 Lập trình viên đến từ Việt Nam
-- 💻 Làm việc với **C#**, **WPF** và **Lua**
-- 🔧 Đang xây dựng một studio desktop để viết script Lua cho **Mini World**: gợi ý code, kiểm tra lỗi và tra cứu API
-
-## 📫 Liên hệ
-
-- GitHub: [@LyraEverlyn](https://github.com/LyraEverlyn)
-- Email: [lyraeverlyn@protonmail.com](mailto:lyraeverlyn@protonmail.com)
-
 ---
 
 <div align="center">
